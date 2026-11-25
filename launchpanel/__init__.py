@@ -62,7 +62,7 @@ This module has the following dependencies:
 
 Launchpad has been tested under Python 2.7 and Python 3.7 on Windows and Ubuntu.
 """
-__version__ = "3.0.1"
+__version__ = "3.0.2"
 
 from .core import launch
 from . import utils

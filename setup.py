@@ -11,7 +11,7 @@ else:
 
 setuptools.setup(
     name='launchpanel',
-    version='3.0.1',
+    version='3.0.2',
     author='Mike Malinowski',
     author_email='mike.malinowski@outlook.com',
     description=short_description,

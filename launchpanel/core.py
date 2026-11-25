@@ -662,6 +662,7 @@ class ActionListWidget(QtWidgets.QListWidget):
         self.setStyleSheet(
             """
                 background-image: url(%s);
+                background-image: url(%s);
                 background-position: top right;
                 background-origin: content;
                 background-repeat: repeat-xy;
