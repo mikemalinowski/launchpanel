@@ -2,8 +2,10 @@
 # Overview
 
 
-LaunchPanel is a simple interface designed to expose LaunchPad Actions
-to the user in an intuitive way.
+LaunchPanel is a graphical interface for Mike Malinowski's
+[LaunchPad Python package](https://pypi.org/project/launchpad/).
+LaunchPad discovers actions in your plugin folders. LaunchPanel lets you
+browse and run those actions by clicking their icons.
 
 LaunchActions are displayed in icon-centric list widgets, and they are
 organised into tabs based on their groups. The user has the ability to
@@ -14,8 +16,8 @@ Video demo coming soon...
 
 # Installation
 
-If you use pip, you can simply run ```pip install launchpanel```. That will 
-pull down the required dependencies (qute, scribble & factories) automatically.
+Run `pip install launchpanel` to install LaunchPanel and its dependencies,
+including LaunchPad.
 
 Alternatively, if you just want to download a file and extract everything to a 
 location you can download __packaged_launchpanel.zip__ and extract the contents
@@ -78,9 +80,10 @@ bespoke set of plugins displayed for each one.
 
 This module has the following dependencies:
 
-    * launchpad
-    * qute
-    * scribble (pip install scribble)
+* [launchpad](https://pypi.org/project/launchpad/)
+* qtility
+* scribble
+* factories
 
 
 # Credits & Collaboration
